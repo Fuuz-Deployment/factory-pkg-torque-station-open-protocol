@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "factory-pkg-torque-station-open-protocol",
+  "name": "Factory Sim Torque Station (Open Protocol) Package",
+  "type": "app",
+  "tagline": "Part 2: devices, flows and a live dashboard in Fuuz for the Torque controller (Open Protocol) simulator (Part 1) of the Factory Simulation Suite.",
+  "categories": [
+    "Manufacturing"
+  ],
+  "hosting": {
+    "cloud": {
+      "supported": true,
+      "minVersion": "2026.12.0",
+      "notes": "Needs Part 1, the Factory Sim Torque Station (Open Protocol) simulator, and the suite's gateway paired as sims-gateway"
+    },
+    "onprem": {
+      "supported": true,
+      "minVersion": "2026.12.0",
+      "notes": "Needs Part 1, the Factory Sim Torque Station (Open Protocol) simulator, and the suite's gateway paired as sims-gateway"
+    },
+    "edge": {
+      "supported": false,
+      "minVersion": "",
+      "notes": ""
+    }
+  },
+  "package": {
+    "path": "Plant Sim Torque Station (Open Protocol)@1.0.0.fuuz"
+  },
+  "dependsOn": []
+}
