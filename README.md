@@ -5,7 +5,7 @@ simulator (`openprotocol-torque`), which is [Part 1, Factory Sim Torque Station 
 
 A wheel-hub fastening station: a nutrunner on an Open Protocol torque controller. Bolt-by-bolt torque traceability tied to the VIN.
 
-The package adds 1 device, 1 device subscription, 6 data flows and 1 screen to your tenant, bound to the device gateway the
+The package adds 1 device, 7 data flows and 1 screen to your tenant, bound to the device gateway the
 [Factory Simulation Suite](https://marketplace.fuuz.com/apps/factory-simulation-suite) installs and pairs as `sims-gateway`.
 
 ## Install
@@ -17,7 +17,7 @@ The package adds 1 device, 1 device subscription, 6 data flows and 1 screen to y
 3. Pair the gateway once: open http://localhost:5990, sign in with your Fuuz email, password and domain, pick your
    tenant, keep the suggested gateway user email and click **Create/Log in user**. It pairs as `sims-gateway`.
 4. Install this package into the same tenant from the Fuuz Marketplace, or import
-   [Plant Sim Torque Station (Open Protocol)@1.0.0.fuuz](Plant%20Sim%20Torque%20Station%20(Open%20Protocol)@1.0.0.fuuz) from this repo.
+   [Plant Sim Torque Station (Open Protocol)@1.0.1.fuuz](Plant%20Sim%20Torque%20Station%20(Open%20Protocol)@1.0.1.fuuz) from this repo.
 5. Give yourself the **Plant Simulators** role, then open **Torque Station Dashboard**. The simulator's own page (from the launch panel) walks
    through the same steps under **Connect to Fuuz**.
 
@@ -26,9 +26,8 @@ The package adds 1 device, 1 device subscription, 6 data flows and 1 screen to y
 - Devices: simsTorqueSt10
 - Screens: Plant Sim Torque Station Dashboard
 - Routes: Torque Station Dashboard
-- Data flows: simsDeviceDashboard, simsNativeSeed, simsTorqueSt10Live, simsTorqueOpenProtocol, simsTorqueKeepAlive, simsTorqueCommand
+- Data flows: simsDeviceDashboard, simsNativeSeed, simsTorqueSt10Live, simsTorqueOpenProtocol, simsTorqueKeepAlive, simsTorqueCommand, simsTorqueSubscriptions
 - Roles: Plant Simulators
-- Device subscriptions: 1
 
-Version 1.0.0. Built in [fuuz-plant-sim](https://github.com/Fuuz-Deployment/fuuz-plant-sim). For development, demos
+Version 1.0.1. Built in [fuuz-plant-sim](https://github.com/Fuuz-Deployment/fuuz-plant-sim). For development, demos
 and training, not for production use.
